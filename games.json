@@ -3,7 +3,7 @@
         "Id": "ProjectA",
         "Name": "던전나이츠",
         "Description": "1학년 1학기 기말프로젝트로 만든 게임.",
-        "Version": "1.0.0",
+        "Version": "1.0.1",
         "Folder": "DongeonNights",
         "Executable": "DongeonNights.exe",
         "ThemeColor": "#7468E8",
@@ -12,8 +12,8 @@
         "Icon": "Assets/Icons/DungeonNights.png",
         "Logo": "Assets/Logos/DungeonNights.png",
 
-        "DownloadUrl": "https://github.com/hoshinouhee123/TaakiLauncher-Server/releases/download/DungeonNights-1.0.0/DungeonNights-1.0.0.zip",
+        "DownloadUrl": "https://github.com/hoshinouhee123/TaakiLauncher-Server/releases/download/DungeonNights-1.0.1/DungeonNights-1.0.1.zip",
 
-        "Sha256": "CBEDC1AD39A39B47F4A443EE36B4B7575F56F5094CC7167F7368BB9623135338"
+        "Sha256": "30d2ef593d9658146ebd687197f2c44c4f1338b06135ca80bb76f9bdc397b09e"
     }
 ]
