@@ -1,0 +1,35 @@
+[
+    {
+        "Id": "notice_001",
+        "GameId": "ALL",
+        "Category": "공지",
+        "Title": "Taaki Launcher 서비스 시작 안내",
+        "Date": "2026-12-13",
+        "Content": "안녕하세요. Taaki Launcher입니다.\n\n앞으로 제작되는 게임을 해당 런처를 통해 설치하고 플레이하실 수 있습니다.\n\n감사합니다.",
+        "Version": "",
+        "IsPinned": true,
+        "Link": ""
+    },
+    {
+        "Id": "patch_001",
+        "GameId": "ProjectA",
+        "Category": "업데이트",
+        "Title": "던전나이츠 1.0.1 업데이트 안내",
+        "Date": "2026-12-13",
+        "Content": "던전나이츠 1.0.1 업데이트가 진행되었습니다.\n\n[변경 사항]\n- 보스 스탯 변경",
+        "Version": "1.0.1",
+        "IsPinned": false,
+        "Link": ""
+    },
+    {
+        "Id": "notice_002",
+        "GameId": "ProjectA",
+        "Category": "공지",
+        "Title": "던전나이츠 플레이 안내",
+        "Date": "2026-12-12",
+        "Content": "던전나이츠가 플레이 가능합니다.\n\n런처를 통해 게임을 다운로드하고 플레이하실 수 있습니다.",
+        "Version": "",
+        "IsPinned": false,
+        "Link": ""
+    }
+]
