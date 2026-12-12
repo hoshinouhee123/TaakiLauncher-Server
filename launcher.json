@@ -1,6 +1,6 @@
 {
-    "Version": "0.1.0",
-    "DownloadUrl": "",
-    "Sha256": "",
-    "ReleaseNotes": "Taaki Launcher 초기 버전입니다."
+    "Version": "0.2.0",
+    "DownloadUrl": "https://github.com/hoshinouhee123/TaakiLauncher-Server/releases/download/Launcher-v0.2.0/TaakiLauncher-v0.2.0-win-x64.zip",
+    "Sha256": "a847d0e4284130a02e38863683be9d1f4d24c39d5008f1f9ba72dd66171d872b",
+    "ReleaseNotes": "런처 자동 업데이트 시스템 및 사용자 편의 기능 개선"
 }
